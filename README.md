@@ -37,4 +37,5 @@ sử dụng ngắt để tính giá trị trung bình in ra LED
 ---
 ## Video Demo
 
+https://drive.google.com/drive/folders/1IFnIQjEj4SUPoAOKMEroPh8H3IlzH0s8?usp=sharing
 
