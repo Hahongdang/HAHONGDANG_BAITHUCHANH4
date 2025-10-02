@@ -1,18 +1,24 @@
 # Tên dự án / Bài tập
 
-Mô tả ngắn gọn về mục tiêu của bài tập này (ví dụ: Lập trình điều khiển GPIO để đọc nút nhấn và nháy LED).
+Đọc giá trị của ADC gửi vào DMA, CPU lấy giá trị của ADC trong DMA để sử lý và in ra LED7 thanh
+
+dùng chế độ Circular mode thì DMA + ADC để theo dõi được ADC liên tục.
+
+sử dụng ngắt để tính giá trị trung bình in ra LED
 
 ---
 
 ## Thông tin nhóm
 
 |STT| | Họ và Tên    |
-|---|
-| 1 | | Nguyễn Văn A |
-| 2 | | Trần Thị B   |
-| 3 | | Lê Văn C     |
 
----
+| 1 | | Hà Hồng Đăng |
+
+| 2 | | Nguyễn Thị Thanh Ngân   |
+
+| 3 | | Đinh Văn Hùng    |
+
+
 
 ## Phần cứng sử dụng
 
@@ -31,4 +37,4 @@ Mô tả ngắn gọn về mục tiêu của bài tập này (ví dụ: Lập tr
 ---
 ## Video Demo
 
-(Dán link YouTube video demo sản phẩm tại đây)
+
